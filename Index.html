@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Conscious Choices | Small Choices. Lasting Impact.</title>
+  
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Great+Vibes&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              cream: '#FAF7F2',
+              cardBg: '#F4EFE6',
+              green: '#1B3B2B',
+              leaf: '#2D5A3C',
+              gold: '#B88E4C',
+              goldLight: '#D4AF37',
+              accent: '#8A9A86'
+            }
+          },
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'serif'],
+            script: ['"Great Vibes"', 'cursive'],
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    body {
+      background-color: #FAF7F2;
+      color: #1B3B2B;
+    }
+    .bg-watercolor {
+      background-image: radial-gradient(circle at top left, rgba(138, 154, 134, 0.15), transparent 40%),
+                        radial-gradient(circle at bottom right, rgba(184, 142, 76, 0.1), transparent 40%);
+    }
+  </style>
+</head>
+<body class="font-sans antialiased bg-watercolor min-h-screen flex flex-col justify-between">
+
+  <!-- ================= NAVBAR ================= -->
+  <header class="sticky top-0 z-40 bg-brand-cream/90 backdrop-blur-md border-b border-brand-gold/20">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      
+      <!-- Logo -->
+      <a href="#home" class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-full border border-brand-gold/40 flex items-center justify-center bg-brand-green text-brand-cream">
+          <i data-lucide="leaf" class="w-5 h-5 text-brand-gold"></i>
+        </div>
+        <div>
+          <span class="font-serif text-xl sm:text-2xl font-bold tracking-tight text-brand-green block leading-none">Conscious Choices</span>
+          <span class="text-[10px] tracking-widest text-brand-gold uppercase">Small Choices. Lasting Impact.</span>
+        </div>
+      </a>
+
+      <!-- Navigation Links -->
+      <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-brand-green">
+        <a href="#home" class="hover:text-brand-gold transition-colors">Home</a>
+        <a href="#ceo-message" class="hover:text-brand-gold transition-colors">Founder's Message</a>
+        <a href="#products" class="hover:text-brand-gold transition-colors">Products</a>
+        <a href="#event" class="hover:text-brand-gold transition-colors">Launch Event</a>
+      </nav>
+
+      <!-- CTA Button -->
+      <div class="flex items-center gap-3">
+        <a href="#rsvp" class="px-5 py-2.5 rounded-full bg-brand-green text-brand-cream text-sm font-medium hover:bg-brand-leaf transition-all shadow-md hover:shadow-lg border border-brand-gold/30">
+          RSVP Now
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ================= HERO SECTION ================= -->
+  <section id="home" class="relative py-16 lg:py-24 overflow-hidden text-center px-4">
+    <div class="max-w-4xl mx-auto space-y-6">
+      <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-brand-gold/40 bg-brand-cardBg text-brand-green text-xs font-semibold uppercase tracking-wider">
+        <i data-lucide="sparkles" class="w-4 h-4 text-brand-gold"></i> Product Launch Invitation
+      </div>
+      
+      <h1 class="font-serif text-4xl sm:text-6xl lg:text-7xl font-bold text-brand-green leading-tight">
+        Gratitude & <br>
+        <span class="font-script text-5xl sm:text-7xl lg:text-8xl text-brand-gold font-normal block mt-2">New Beginnings</span>
+      </h1>
+
+      <p class="font-serif text-lg sm:text-2xl text-brand-green/80 italic max-w-2xl mx-auto font-normal">
+        "With a grateful heart, I warmly invite you to join me for an afternoon of togetherness as I reflect on sixty years of life’s blessings and introduce a dream inspired by my values and experiences."
+      </p>
+
+      <div class="pt-4 flex flex-wrap justify-center gap-4">
+        <a href="#products" class="px-6 py-3 rounded-full bg-brand-gold text-white font-medium hover:bg-brand-gold/90 transition shadow-md">
+          Explore Products
+        </a>
+        <a href="#event" class="px-6 py-3 rounded-full border border-brand-green text-brand-green font-medium hover:bg-brand-green/5 transition">
+          Event Details
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FOUNDER / CEO MESSAGE SECTION ================= -->
+  <section id="ceo-message" class="py-16 bg-brand-cardBg/60 border-y border-brand-gold/20">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6">
+      <div class="bg-brand-cream border border-brand-gold/30 rounded-2xl p-8 sm:p-12 shadow-xl relative overflow-hidden">
+        
+        <div class="grid md:grid-cols-12 gap-8 items-center">
+          
+          <!-- Founder Image Placeholder -->
+          <div class="md:col-span-4 text-center">
+            <div class="relative w-44 h-44 sm:w-52 sm:h-52 mx-auto rounded-full p-2 border-2 border-dashed border-brand-gold/60">
+              <div class="w-full h-full rounded-full bg-brand-green/10 flex items-center justify-center overflow-hidden">
+                <!-- Replace src with actual image URL if available -->
+                <i data-lucide="user" class="w-20 h-20 text-brand-green/40"></i>
+              </div>
+            </div>
+            <h3 class="font-serif text-2xl font-bold text-brand-green mt-4">Chandrakala Vootkur</h3>
+            <p class="text-xs uppercase tracking-widest text-brand-gold font-semibold">Founder & Visionary</p>
+          </div>
+
+          <!-- Message Content -->
+          <div class="md:col-span-8 space-y-4">
+            <div class="inline-block border-b-2 border-brand-gold pb-1">
+              <span class="font-serif text-sm font-bold uppercase tracking-widest text-brand-green">Message from the Founder</span>
+            </div>
+            
+            <h2 class="font-serif text-3xl font-bold text-brand-green">Building a Sustainable Tomorrow through Mindful Living</h2>
+            
+            <p class="text-brand-green/90 leading-relaxed text-sm sm:text-base">
+              As I mark six decades of life's journey, <strong>Conscious Choices</strong> is the realization of a deeply held belief: that every small everyday decision holds the power to shape a healthier, greener planet for future generations.
+            </p>
+            
+            <p class="text-brand-green/90 leading-relaxed text-sm sm:text-base">
+              Our eco-friendly, earth-first product line is designed to seamlessly blend sustainability, quality, and beauty into daily living. Thank you for walking this path of intentional living with us.
+            </p>
+
+            <div class="pt-2 font-script text-3xl text-brand-gold">
+              Chandrakala Vootkur
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= PRODUCT SHOWCASE SECTION ================= -->
+  <section id="products" class="py-20 px-4 max-w-6xl mx-auto">
+    <div class="text-center space-y-3 mb-12">
+      <span class="text-xs font-semibold uppercase tracking-widest text-brand-gold">Earth-Friendly & Sustainable</span>
+      <h2 class="font-serif text-3xl sm:text-5xl font-bold text-brand-green">The Launch Collection</h2>
+      <p class="text-brand-green/70 max-w-xl mx-auto text-sm sm:text-base">
+        Crafted with zero-waste principles, natural biodegradable materials, and timeless design.
+      </p>
+    </div>
+
+    <!-- Products Grid -->
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+      
+      <!-- Product Card 1 -->
+      <div class="bg-brand-cream border border-brand-gold/20 rounded-xl overflow-hidden shadow-sm hover:shadow-md transition group">
+        <div class="h-56 bg-brand-cardBg flex items-center justify-center p-6 relative">
+          <i data-lucide="package" class="w-16 h-16 text-brand-leaf/40 group-hover:scale-110 transition duration-300"></i>
+          <span class="absolute top-3 right-3 bg-brand-green text-brand-cream text-[10px] px-2.5 py-1 rounded-full uppercase font-medium">100% Organic</span>
+        </div>
+        <div class="p-6 space-y-2">
+          <h3 class="font-serif text-xl font-bold text-brand-green">Sustainable Home Essentials</h3>
+          <p class="text-xs text-brand-green/70 leading-relaxed">Eco-friendly household items crafted from renewable plant fibers and zero toxic residues.</p>
+          <div class="pt-2 flex items-center justify-between">
+            <span class="text-sm font-semibold text-brand-gold">Conscious Living</span>
+            <button class="text-xs font-medium text-brand-green underline hover:text-brand-gold">Learn More</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product Card 2 -->
+      <div class="bg-brand-cream border border-brand-gold/20 rounded-xl overflow-hidden shadow-sm hover:shadow-md transition group">
+        <div class="h-56 bg-brand-cardBg flex items-center justify-center p-6 relative">
+          <i data-lucide="coffee" class="w-16 h-16 text-brand-leaf/40 group-hover:scale-110 transition duration-300"></i>
+          <span class="absolute top-3 right-3 bg-brand-gold text-white text-[10px] px-2.5 py-1 rounded-full uppercase font-medium">Biodegradable</span>
+        </div>
+        <div class="p-6 space-y-2">
+          <h3 class="font-serif text-xl font-bold text-brand-green">Natural Bambooware & Dining</h3>
+          <p class="text-xs text-brand-green/70 leading-relaxed">Elegant dining accessories created to eliminate single-use plastics without compromising aesthetics.</p>
+          <div class="pt-2 flex items-center justify-between">
+            <span class="text-sm font-semibold text-brand-gold">Zero Waste</span>
+            <button class="text-xs font-medium text-brand-green underline hover:text-brand-gold">Learn More</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product Card 3 -->
+      <div class="bg-brand-cream border border-brand-gold/20 rounded-xl overflow-hidden shadow-sm hover:shadow-md transition group">
+        <div class="h-56 bg-brand-cardBg flex items-center justify-center p-6 relative">
+          <i data-lucide="flower-2" class="w-16 h-16 text-brand-leaf/40 group-hover:scale-110 transition duration-300"></i>
+          <span class="absolute top-3 right-3 bg-brand-green text-brand-cream text-[10px] px-2.5 py-1 rounded-full uppercase font-medium">Handcrafted</span>
+        </div>
+        <div class="p-6 space-y-2">
+          <h3 class="font-serif text-xl font-bold text-brand-green">Organic Wellness Kits</h3>
+          <p class="text-xs text-brand-green/70 leading-relaxed">Pure, earth-conscious self-care products crafted with sustainably sourced botanical ingredients.</p>
+          <div class="pt-2 flex items-center justify-between">
+            <span class="text-sm font-semibold text-brand-gold">Earth First</span>
+            <button class="text-xs font-medium text-brand-green underline hover:text-brand-gold">Learn More</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ================= EVENT & LOCATION DETAILS ================= -->
+  <section id="event" class="py-16 bg-brand-green text-brand-cream">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6">
+      
+      <div class="text-center mb-12 space-y-2">
+        <span class="text-brand-gold uppercase text-xs tracking-widest font-semibold">Join Us For The Unveiling</span>
+        <h2 class="font-serif text-3xl sm:text-5xl font-bold">Launch Event Details</h2>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-8 text-center">
+        
+        <!-- Date & Time -->
+        <div class="p-6 rounded-xl border border-brand-gold/30 bg-brand-leaf/20 space-y-3">
+          <div class="w-12 h-12 rounded-full bg-brand-gold/20 flex items-center justify-center mx-auto text-brand-gold">
+            <i data-lucide="calendar" class="w-6 h-6"></i>
+          </div>
+          <h3 class="font-serif text-2xl font-semibold">Date & Time</h3>
+          <p class="text-sm font-medium text-brand-gold">FRIDAY, 7 AUGUST 2026</p>
+          <p class="text-xs text-brand-cream/80">10:30 AM – 1:00 PM</p>
+          <p class="text-xs italic text-brand-gold">Lunch to follow</p>
+        </div>
+
+        <!-- Venue -->
+        <div class="p-6 rounded-xl border border-brand-gold/30 bg-brand-leaf/20 space-y-3">
+          <div class="w-12 h-12 rounded-full bg-brand-gold/20 flex items-center justify-center mx-auto text-brand-gold">
+            <i data-lucide="map-pin" class="w-6 h-6"></i>
+          </div>
+          <h3 class="font-serif text-2xl font-semibold">Venue</h3>
+          <p class="text-sm font-medium text-brand-gold">Madhura Banquet Halls</p>
+          <p class="text-xs text-brand-cream/80">GSM Mall, Chanda Nagar</p>
+          <p class="text-xs text-brand-cream/80">Hyderabad</p>
+        </div>
+
+        <!-- RSVP Contacts -->
+        <div class="p-6 rounded-xl border border-brand-gold/30 bg-brand-leaf/20 space-y-3">
+          <div class="w-12 h-12 rounded-full bg-brand-gold/20 flex items-center justify-center mx-auto text-brand-gold">
+            <i data-lucide="phone-call" class="w-6 h-6"></i>
+          </div>
+          <h3 class="font-serif text-2xl font-semibold">RSVP Contacts</h3>
+          <div class="space-y-1 pt-1">
+            <a href="tel:9849113892" class="block text-sm font-semibold text-brand-gold hover:underline">9849113892</a>
+            <a href="tel:6300245604" class="block text-sm font-semibold text-brand-gold hover:underline">6300245604</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= RSVP FORM SECTION ================= -->
+  <section id="rsvp" class="py-20 px-4 max-w-xl mx-auto">
+    <div class="bg-brand-cream border border-brand-gold/40 rounded-2xl p-8 shadow-lg space-y-6">
+      <div class="text-center space-y-2">
+        <h2 class="font-serif text-3xl font-bold text-brand-green">Confirm Your Presence</h2>
+        <p class="text-xs text-brand-green/70">Please let us know if you will be joining us for the product launch & celebration.</p>
+      </div>
+
+      <form onsubmit="handleRSVP(event)" class="space-y-4">
+        <div>
+          <label class="block text-xs font-semibold uppercase text-brand-green mb-1">Full Name</label>
+          <input type="text" required placeholder="Enter your full name" class="w-full px-4 py-2.5 rounded-lg border border-brand-gold/30 bg-white text-sm text-brand-green focus:outline-none focus:border-brand-green">
+        </div>
+
+        <div>
+          <label class="block text-xs font-semibold uppercase text-brand-green mb-1">Phone Number</label>
+          <input type="tel" required placeholder="Enter your phone number" class="w-full px-4 py-2.5 rounded-lg border border-brand-gold/30 bg-white text-sm text-brand-green focus:outline-none focus:border-brand-green">
+        </div>
+
+        <div>
+          <label class="block text-xs font-semibold uppercase text-brand-green mb-1">Number of Attendees</label>
+          <select class="w-full px-4 py-2.5 rounded-lg border border-brand-gold/30 bg-white text-sm text-brand-green focus:outline-none focus:border-brand-green">
+            <option>1 Person</option>
+            <option>2 Persons</option>
+            <option>3+ Persons</option>
+          </select>
+        </div>
+
+        <button type="submit" class="w-full py-3 rounded-lg bg-brand-green text-brand-cream font-medium text-sm hover:bg-brand-leaf transition shadow-md">
+          Submit Confirmation
+        </button>
+      </form>
+      <p id="rsvpSuccess" class="hidden text-center text-xs font-medium text-emerald-700 bg-emerald-50 py-2 rounded-md border border-emerald-200">
+        Thank you! Your RSVP confirmation has been received.
+      </p>
+    </div>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="bg-brand-green text-brand-cream/80 py-12 border-t border-brand-gold/20 text-center text-xs space-y-4">
+    <div class="max-w-4xl mx-auto px-4 space-y-2">
+      <p class="font-serif text-xl font-bold text-brand-cream">Conscious Choices</p>
+      <p class="text-brand-gold">Small Choices. Lasting Impact.</p>
+      <p class="pt-4 text-brand-cream/50">&copy; 2026 Conscious Choices. All Rights Reserved. Inspired by Chandrakala Vootkur.</p>
+    </div>
+  </footer>
+
+  <script>
+    lucide.createIcons();
+
+    function handleRSVP(e) {
+      e.preventDefault();
+      document.getElementById('rsvpSuccess').classList.remove('hidden');
+      e.target.reset();
+    }
+  </script>
+</body>
+</html>
